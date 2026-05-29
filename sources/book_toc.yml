@@ -1,0 +1,326 @@
+source: "user_provided_book_toc_photos"
+captured_from:
+  - "C:\\Users\\zhzhw\\Downloads\\IMG_3084.HEIC"
+  - "C:\\Users\\zhzhw\\Downloads\\IMG_3085.HEIC"
+notes:
+  - "页码来自用户提供的书籍目录照片。"
+  - "每日学习提纲引用书籍范围时，优先使用本文件。"
+
+chapters:
+  - chapter: "front"
+    title: "効率的かつ効果的に学習できる矢沢メソッド"
+    start_page: 1
+    end_page: 6
+    sections:
+      - section: "front.1"
+        title: "超効率学習で合格をつかむ「矢沢メソッド」とは？"
+        page: 2
+
+  - chapter: 1
+    title: "受験ガイダンス"
+    start_page: 7
+    end_page: 26
+    sections:
+      - section: "1.0"
+        title: "なぜ基本情報技術者試験を受けるのか？"
+        page: 8
+      - section: "1.1"
+        title: "基本情報技術者試験の内容"
+        page: 11
+      - section: "1.2"
+        title: "情報処理推進機構のWebページから入手できる情報"
+        page: 15
+      - section: "1.3"
+        title: "問題解法テクニック"
+        page: 21
+      - section: "1.4"
+        title: "学習方法と学習スケジュール"
+        page: 24
+
+  - chapter: 2
+    title: "2進数"
+    start_page: 27
+    end_page: 60
+    sections:
+      - section: "2.0"
+        title: "なぜ2進数を学ぶのか？"
+        page: 28
+      - section: "2.1"
+        title: "10進数と2進数の変換"
+        page: 34
+      - section: "2.2"
+        title: "2進数と16進数および8進数の変換"
+        page: 38
+      - section: "2.3"
+        title: "2の補数表現と小数点形式"
+        page: 43
+      - section: "2.4"
+        title: "シフト演算と符号拡張"
+        page: 51
+      - section: "2.5"
+        title: "2進数の練習問題"
+        page: 57
+      - section: "2.6"
+        title: "2進数の練習問題の解答・解説"
+        page: 60
+
+  - chapter: 3
+    title: "論理演算"
+    start_page: 63
+    end_page: 96
+    sections:
+      - section: "3.0"
+        title: "なぜ論理演算を学ぶのか？"
+        page: 64
+      - section: "3.1"
+        title: "論理演算とベン図の関係"
+        page: 69
+      - section: "3.2"
+        title: "論理演算で条件を結び付ける"
+        page: 72
+      - section: "3.3"
+        title: "論理演算によるマスク"
+        page: 76
+      - section: "3.4"
+        title: "論理演算による加算"
+        page: 81
+      - section: "3.5"
+        title: "論理演算の練習問題"
+        page: 89
+      - section: "3.6"
+        title: "論理演算の練習問題の解答・解説"
+        page: 94
+
+  - chapter: 4
+    title: "データベース"
+    start_page: 99
+    end_page: 146
+    sections:
+      - section: "4.0"
+        title: "なぜデータベースを学ぶのか？"
+        page: 100
+      - section: "4.1"
+        title: "E-R図"
+        page: 108
+      - section: "4.2"
+        title: "関係データベースの正規化"
+        page: 112
+      - section: "4.3"
+        title: "SQL"
+        page: 119
+      - section: "4.4"
+        title: "トランザクション処理"
+        page: 134
+      - section: "4.5"
+        title: "データベースの練習問題"
+        page: 141
+      - section: "4.6"
+        title: "データベースの練習問題の解答・解説"
+        page: 146
+
+  - chapter: 5
+    title: "ネットワーク"
+    start_page: 151
+    end_page: 188
+    sections:
+      - section: "5.0"
+        title: "なぜネットワークを学ぶのか？"
+        page: 152
+      - section: "5.1"
+        title: "ネットワークの構成とプロトコル"
+        page: 155
+      - section: "5.2"
+        title: "OSI基本参照モデル"
+        page: 161
+      - section: "5.3"
+        title: "ネットワークの識別番号"
+        page: 168
+      - section: "5.4"
+        title: "IPアドレス"
+        page: 173
+      - section: "5.5"
+        title: "ネットワークの練習問題"
+        page: 184
+      - section: "5.6"
+        title: "ネットワークの練習問題の解答・解説"
+        page: 188
+
+  - chapter: 6
+    title: "セキュリティ"
+    start_page: 191
+    end_page: 225
+    sections:
+      - section: "6.0"
+        title: "なぜセキュリティを学ぶのか？"
+        page: 192
+      - section: "6.1"
+        title: "技術を悪用した攻撃手法"
+        page: 196
+      - section: "6.2"
+        title: "セキュリティ技術"
+        page: 201
+      - section: "6.3"
+        title: "セキュリティ対策"
+        page: 210
+      - section: "6.4"
+        title: "セキュリティ管理"
+        page: 218
+      - section: "6.5"
+        title: "セキュリティの練習問題"
+        page: 221
+      - section: "6.6"
+        title: "セキュリティの練習問題の解答・解説"
+        page: 225
+
+  - chapter: 7
+    title: "アルゴリズムとデータ構造"
+    start_page: 229
+    end_page: 268
+    sections:
+      - section: "7.0"
+        title: "なぜアルゴリズムとデータ構造を学ぶのか？"
+        page: 230
+      - section: "7.1"
+        title: "基本的なソートのアルゴリズム"
+        page: 237
+      - section: "7.2"
+        title: "基本的なサーチのアルゴリズム"
+        page: 244
+      - section: "7.3"
+        title: "基本的なデータ構造"
+        page: 253
+      - section: "7.4"
+        title: "アルゴリズムとデータ構造の練習問題"
+        page: 263
+      - section: "7.5"
+        title: "アルゴリズムとデータ構造の練習問題の解答・解説"
+        page: 268
+
+  - chapter: 8
+    title: "テクノロジ系の計算問題"
+    start_page: 271
+    end_page: 301
+    sections:
+      - section: "8.0"
+        title: "なぜテクノロジ系の計算問題が出題されるのか？"
+        page: 272
+      - section: "8.1"
+        title: "コンピュータシステムの計算問題"
+        page: 279
+      - section: "8.2"
+        title: "技術要素の計算問題"
+        page: 285
+      - section: "8.3"
+        title: "開発技術の計算問題"
+        page: 289
+      - section: "8.4"
+        title: "テクノロジ系の計算問題の練習問題"
+        page: 297
+      - section: "8.5"
+        title: "テクノロジ系の計算問題の練習問題の解答・解説"
+        page: 301
+
+  - chapter: 9
+    title: "マネジメント系とストラテジ系の要点"
+    start_page: 305
+    end_page: 328
+    sections:
+      - section: "9.0"
+        title: "なぜマネジメント系とストラテジ系の要点を学ぶのか？"
+        page: 306
+      - section: "9.1"
+        title: "マネジメント系の要点"
+        page: 311
+      - section: "9.2"
+        title: "ストラテジ系の要点"
+        page: 316
+      - section: "9.3"
+        title: "マネジメント系とストラテジ系の要点の練習問題"
+        page: 324
+      - section: "9.4"
+        title: "マネジメント系とストラテジ系の要点の練習問題の解答・解説"
+        page: 328
+
+  - chapter: 10
+    title: "マネジメント系とストラテジ系の計算問題"
+    start_page: 331
+    end_page: 357
+    sections:
+      - section: "10.0"
+        title: "なぜマネジメント系とストラテジ系の計算問題が出題されるのか？"
+        page: 332
+      - section: "10.1"
+        title: "マネジメント系の計算問題"
+        page: 337
+      - section: "10.2"
+        title: "ストラテジ系の計算問題"
+        page: 347
+      - section: "10.3"
+        title: "マネジメント系とストラテジ系の計算問題の練習問題"
+        page: 353
+      - section: "10.4"
+        title: "マネジメント系とストラテジ系の計算問題の練習問題の解答・解説"
+        page: 357
+
+  - chapter: 11
+    title: "科目Bの対策"
+    start_page: 363
+    end_page: 398
+    sections:
+      - section: "11.0"
+        title: "なぜ擬似言語の読み方と情報セキュリティのポイントを学ぶのか？"
+        page: 364
+      - section: "11.1"
+        title: "擬似言語の読み方"
+        page: 368
+      - section: "11.2"
+        title: "情報セキュリティのポイント"
+        page: 387
+      - section: "11.3"
+        title: "科目Bの対策の練習問題"
+        page: 392
+      - section: "11.4"
+        title: "科目Bの対策の練習問題の解答・解説"
+        page: 398
+
+  - chapter: 12
+    title: "令和6年度 基本情報技術者試験 公開問題"
+    start_page: 401
+    end_page: 429
+    sections:
+      - section: "12.0"
+        title: "なぜ公開問題を解くのか？"
+        page: 402
+      - section: "12.1"
+        title: "科目Aの公開問題"
+        page: 404
+      - section: "12.2"
+        title: "科目Aの公開問題の解答"
+        page: 411
+      - section: "12.3"
+        title: "科目Aの公開問題の解説"
+        page: 412
+      - section: "12.4"
+        title: "科目Bの公開問題"
+        page: 418
+      - section: "12.5"
+        title: "科目Bの公開問題の解答"
+        page: 428
+      - section: "12.6"
+        title: "科目Bの公開問題の解説"
+        page: 429
+
+  - chapter: "appendix"
+    title: "基本情報技術者模擬試験のご案内"
+    start_page: 433
+    end_page: 437
+    sections:
+      - section: "Appendix 01"
+        title: "なぜ試験問題の全問を解くのか？"
+        page: 434
+      - section: "Appendix 02"
+        title: "模擬試験のダウンロード方法と実施方法"
+        page: 435
+      - section: "index"
+        title: "索引"
+        page: 437
