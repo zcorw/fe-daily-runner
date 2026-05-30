@@ -51,8 +51,9 @@ Use `data/fe_siken_questions.sqlite` first when available.
 6. Every database-backed question must include:
    - 来源类型: `【DB索引参照】`
    - 来源URL: exact `questions.url`
-7. If the SQLite database is missing or empty, rebuild the index from `sources/fe_siken_07_haru_top_nav.yml` using `scripts/scrape_fe_siken_questions.py` when possible. If that fails, fall back to clearly labeled original/adapted questions.
-8. Do not copy large third-party text beyond what is needed for the selected practice item. Preserve clear source labeling and URLs for scraped questions.
+7. If a database-backed question contains images, use the local cached Markdown path from `question_details.question_text` or `question_assets.public_path` such as `/assets/fe-siken/...`; do not hotlink the remote image URL in the daily page unless no local cache exists.
+8. If the SQLite database is missing or empty, rebuild the index from `sources/fe_siken_07_haru_top_nav.yml` using `scripts/scrape_fe_siken_questions.py` when possible. If that fails, fall back to clearly labeled original/adapted questions.
+9. Do not copy large third-party text beyond what is needed for the selected practice item. Preserve clear source labeling and URLs for scraped questions.
 
 ## Daily page path
 

@@ -145,13 +145,57 @@ def init_db(conn: sqlite3.Connection) -> None:
         CREATE TABLE IF NOT EXISTS question_details (
             question_url TEXT PRIMARY KEY,
             question_text TEXT NOT NULL,
+            question_html TEXT NOT NULL DEFAULT '',
             choices_json TEXT NOT NULL,
+            choices_html_json TEXT NOT NULL DEFAULT '{}',
             answer TEXT NOT NULL,
             explanation TEXT NOT NULL,
+            explanation_html TEXT NOT NULL DEFAULT '',
+            images_json TEXT NOT NULL DEFAULT '[]',
+            has_images INTEGER NOT NULL DEFAULT 0,
             fetched_at TEXT NOT NULL
         );
+
+        CREATE TABLE IF NOT EXISTS question_assets (
+            id INTEGER PRIMARY KEY,
+            question_url TEXT NOT NULL,
+            section TEXT NOT NULL,
+            choice_label TEXT,
+            asset_type TEXT NOT NULL,
+            url TEXT NOT NULL,
+            local_path TEXT NOT NULL DEFAULT '',
+            public_path TEXT NOT NULL DEFAULT '',
+            alt TEXT,
+            width TEXT,
+            height TEXT,
+            order_index INTEGER NOT NULL,
+            fetched_at TEXT NOT NULL,
+            FOREIGN KEY(question_url) REFERENCES question_details(question_url)
+        );
+
+        CREATE INDEX IF NOT EXISTS idx_question_assets_question_url
+            ON question_assets(question_url);
         """
     )
+    columns = {row[1] for row in conn.execute("PRAGMA table_info(question_details)")}
+    migrations = {
+        "question_html": "ALTER TABLE question_details ADD COLUMN question_html TEXT NOT NULL DEFAULT ''",
+        "choices_html_json": "ALTER TABLE question_details ADD COLUMN choices_html_json TEXT NOT NULL DEFAULT '{}'",
+        "explanation_html": "ALTER TABLE question_details ADD COLUMN explanation_html TEXT NOT NULL DEFAULT ''",
+        "images_json": "ALTER TABLE question_details ADD COLUMN images_json TEXT NOT NULL DEFAULT '[]'",
+        "has_images": "ALTER TABLE question_details ADD COLUMN has_images INTEGER NOT NULL DEFAULT 0",
+    }
+    for column, statement in migrations.items():
+        if column not in columns:
+            conn.execute(statement)
+    asset_columns = {row[1] for row in conn.execute("PRAGMA table_info(question_assets)")}
+    asset_migrations = {
+        "local_path": "ALTER TABLE question_assets ADD COLUMN local_path TEXT NOT NULL DEFAULT ''",
+        "public_path": "ALTER TABLE question_assets ADD COLUMN public_path TEXT NOT NULL DEFAULT ''",
+    }
+    for column, statement in asset_migrations.items():
+        if column not in asset_columns:
+            conn.execute(statement)
 
 
 def main() -> int:
