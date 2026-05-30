@@ -206,6 +206,37 @@ def parse_detail(
             assets.extend(choice_assets)
 
     if not choices:
+        choice_block_html = extract_html(
+            r'<div\s+class="ansbg"[^>]*>\s*<ul\s+class="selectList[^"]*"[^>]*>(.*?)</ul>\s*</div>',
+            html,
+            "choices",
+        )
+        choice_block_text, choice_assets = parse_fragment(choice_block_html, url, "choice")
+        assets.extend(choice_assets)
+        labels = [
+            strip_tags(label_html)
+            for label_html in re.findall(
+                r'<button\s+class="selectBtn"[^>]*>(.*?)</button>',
+                choice_block_html,
+                flags=re.IGNORECASE | re.DOTALL,
+            )
+        ]
+        image_markdown = "\n".join(
+            f"![{asset.alt or asset.public_path.rsplit('/', 1)[-1]}]({asset.public_path})"
+            for asset in choice_assets
+        )
+        for index, label in enumerate(labels):
+            if not label:
+                continue
+            text = f"選択肢画像を参照（{label}）"
+            if index == 0 and image_markdown:
+                text = f"{text}\n{image_markdown}"
+            elif index == 0 and choice_block_text:
+                text = f"{text}\n{choice_block_text}"
+            choices[label] = text
+            choices_html[label] = choice_block_html
+
+    if not choices:
         raise RuntimeError("Could not extract choices")
     return question_text, question_html, choices, choices_html, answer, explanation, explanation_html, assets
 
