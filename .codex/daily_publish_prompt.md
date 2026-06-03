@@ -11,6 +11,7 @@ Ensure the FE-study-style structure exists under the repository root. Read these
 - `sources/ipa_public_questions.md`
 - `sources/reference_notes.md`
 - `sources/book_toc.yml`
+- `docs/june-study-plan.md`
 - `personal/weak_points.md`
 - `personal/mistake_log.md`
 - `personal/progress.md`
@@ -33,27 +34,56 @@ If a required context file is missing, create a concise initial version only whe
   - 法務
   - calculation topics such as 稼働率, 伝送時間, 損益分岐点, 基数変換, 補数, 浮動小数点
 
+## Monthly plan policy
+
+Use `docs/june-study-plan.md` as the primary plan source for June 2026 daily generation.
+
+For TODAY:
+
+1. Find the row in `docs/june-study-plan.md` whose `Date` equals TODAY.
+2. Use that row's `Main Theme` as today's theme.
+3. Use that row's `20-Minute Reading Assignment` exactly as today's book reading range.
+   - Do not replace it with a broad chapter range.
+   - The reading assignment is intentionally small, usually about 4-8 pages.
+4. Use that row's `Practice Focus` to distribute the 10 科目A practice questions.
+   - Example: `SQL 3, normalization 3, transaction 2, security 2` means generate/select 3 SQL questions, 3 normalization questions, 2 transaction questions, and 2 security questions.
+   - If the exact categories do not exist in the database, select the nearest matching `topic` / `category` while preserving the intended distribution.
+5. Use recent progress, weak points, and mistake log only to choose questions within the planned categories, not to replace the day's planned theme.
+6. If TODAY is not present in `docs/june-study-plan.md`, fall back to the weak-point rotation policy in this prompt.
+7. The daily page must mention that today's content follows the June plan row for TODAY.
+
 ## Book page ranges
 
-Daily study pages must include a book page range section derived from `sources/book_toc.yml`.
+Daily study pages must include a book page range section.
 
-For today's topics, list only the relevant chapter/section/page ranges. Include a small 科目B maintenance range when useful.
+For June 2026, derive this section primarily from `docs/june-study-plan.md`:
+
+- Use the `20-Minute Reading Assignment` cell for TODAY.
+- Keep the listed page range narrow.
+- Do not expand to the full chapter unless TODAY's plan row explicitly says to review the whole chapter.
+- Use `sources/book_toc.yml` only as supporting reference when validating chapter/page labels.
+- Include a small 科目B maintenance range only if TODAY's plan row includes one.
 
 ## Question source rules
 
 Use `data/fe_siken_questions.sqlite` first when available.
 
 1. Query `questions` for `exam_part = '科目A'`.
-2. Select candidates matching weak points, topic, category, and recent progress.
-3. Prefer existing `question_details` rows.
-4. If a selected question has no row in `question_details`, fetch the actual `questions.url` page, extract question text, choices, answer, and explanation, then insert/update `question_details`.
-5. For database-backed questions, never rewrite or invent the question text, choices, correct answer, or explanation from `topic` / `category` alone. Use `question_details` as the source of those fields.
-6. Every database-backed question must include:
+2. Select candidates according to TODAY's `Practice Focus` in `docs/june-study-plan.md` when TODAY has a plan row.
+   - Map the focus items to `questions.topic` and `questions.category`.
+   - Keep the final set at exactly 10 questions.
+   - Preserve the planned distribution as closely as possible.
+   - Use weak points, mistake log, and progress only as tie-breakers inside the planned focus categories.
+3. If TODAY has no plan row, select candidates matching weak points, topic, category, and recent progress.
+4. Prefer existing `question_details` rows.
+5. If a selected question has no row in `question_details`, fetch the actual `questions.url` page, extract question text, choices, answer, and explanation, then insert/update `question_details`.
+6. For database-backed questions, never rewrite or invent the question text, choices, correct answer, or explanation from `topic` / `category` alone. Use `question_details` as the source of those fields.
+7. Every database-backed question must include:
    - 来源类型: `【DB索引参照】`
    - 来源URL: exact `questions.url`
-7. If a database-backed question contains images, use the local cached Markdown path from `question_details.question_text` or `question_assets.public_path` such as `/assets/fe-siken/...`; do not hotlink the remote image URL in the daily page unless no local cache exists.
-8. If the SQLite database is missing or empty, rebuild the index from `sources/fe_siken_07_haru_top_nav.yml` using `scripts/scrape_fe_siken_questions.py` when possible. If that fails, fall back to clearly labeled original/adapted questions.
-9. Do not copy large third-party text beyond what is needed for the selected practice item. Preserve clear source labeling and URLs for scraped questions.
+8. If a database-backed question contains images, use the local cached Markdown path from `question_details.question_text` or `question_assets.public_path` such as `/assets/fe-siken/...`; do not hotlink the remote image URL in the daily page unless no local cache exists.
+9. If the SQLite database is missing or empty, rebuild the index from `sources/fe_siken_07_haru_top_nav.yml` using `scripts/scrape_fe_siken_questions.py` when possible. If that fails, fall back to clearly labeled original/adapted questions.
+10. Do not copy large third-party text beyond what is needed for the selected practice item. Preserve clear source labeling and URLs for scraped questions.
 
 ## Daily page path
 
@@ -78,7 +108,9 @@ Generate the Markdown page with these sections:
 
 1. 今日目标
    - 今日主题 1～2 个
+   - For June 2026, use TODAY's `Main Theme` from `docs/june-study-plan.md`.
    - 为什么今天学这些
+   - Mention that today's theme and reading range come from the June plan when a TODAY row exists.
    - 今日目标正确率
    - 今日预计学习时间: around 60 minutes
 
@@ -91,8 +123,10 @@ Generate the Markdown page with these sections:
      - 10分钟: 记录错题原因与明日复习点
 
 3. 今日书籍学习范围
-   - Derived from `sources/book_toc.yml`
-   - Include chapter/section/page ranges relevant to today's topics.
+   - For June 2026, use TODAY's `20-Minute Reading Assignment` from `docs/june-study-plan.md`.
+   - Do not broaden the reading range beyond the planned small section.
+   - Include the exact planned chapter/section/page range in the page.
+   - Use `sources/book_toc.yml` only to validate/support page references.
 
 4. 今日学习清单
    - Checklist format.
@@ -115,6 +149,8 @@ Generate the Markdown page with these sections:
 7. 今日科目A练习题
    - 10 four-choice questions.
    - Mainly 科目A.
+   - For June 2026, distribute the 10 questions according to TODAY's `Practice Focus` in `docs/june-study-plan.md`.
+   - Add a short line before the questions showing the planned distribution, for example: `今日题目配比: SQL 3 / normalization 3 / transaction 2 / security 2`.
    - If database-backed, use actual `question_details` / actual page content and include 来源URL.
    - Each question must include:
      - 来源类型
@@ -145,7 +181,8 @@ Generate the Markdown page with these sections:
 ```
 
 9. 明日建议
-   - Based on today's topics, recent progress, and mistake log.
+   - If tomorrow exists in `docs/june-study-plan.md`, use tomorrow's planned `Main Theme` and `20-Minute Reading Assignment`.
+   - Otherwise, base it on today's topics, recent progress, and mistake log.
    - Include suggested book page range when relevant.
 
 ## Progress and state updates
@@ -318,6 +355,9 @@ Verify:
 - Today's page exists.
 - Front matter exists.
 - Page includes book page ranges.
+- If TODAY exists in `docs/june-study-plan.md`, the page uses TODAY's planned `Main Theme`.
+- If TODAY exists in `docs/june-study-plan.md`, the book section uses TODAY's planned `20-Minute Reading Assignment` and does not expand it to a broad chapter range.
+- If TODAY exists in `docs/june-study-plan.md`, the 10 questions follow TODAY's planned `Practice Focus` as closely as possible.
 - Page includes exactly 10 practice questions.
 - Every question has source type.
 - Database-backed questions have 来源URL.
