@@ -1,78 +1,76 @@
 # FE June 2026 Study Plan
 
-This plan controls the daily FE study workload to about 60 minutes. The main
-focus is 科目A. 科目B is kept as short reading maintenance only.
+This plan keeps each day to about 60 minutes. The reading assignment is limited
+to one or two small book sections, usually about 4-8 pages, so it can realistically
+fit into the 20-minute reading slot.
 
-Current completed pages:
-
-- 2026-06-01: データベース / マネジメント系・ストラテジ系計算
-- 2026-06-02: 情報セキュリティ / 法務
-- 2026-06-03: ネットワーク / 情報セキュリティ対策
+The main focus is 科目A. 科目B is only short maintenance.
 
 ## Daily Time Box
 
 | Time | Work |
 |---:|---|
 | 10 min | Review recent wrong terms and formulas |
-| 20 min | Read the assigned book pages |
+| 20 min | Read only the assigned small book range |
 | 20 min | Complete 10 科目A questions |
 | 10 min | Record mistakes and tomorrow's review points |
 
-## Book Page Reference
+## Book Section Reference
 
-| Area | Book Range |
+| Area | Small Sections Used In This Plan |
 |---|---|
-| 2進数 | Chapter 2, p.027-060 |
-| 論理演算 | Chapter 3, p.063-096 |
-| データベース | Chapter 4, p.099-146 |
-| ネットワーク | Chapter 5, p.151-188 |
-| セキュリティ | Chapter 6, p.191-225 |
-| アルゴリズム・データ構造 | Chapter 7, p.229-268 |
-| テクノロジ系計算 | Chapter 8, p.271-301 |
-| マネジメント・ストラテジ要点 | Chapter 9, p.305-328 |
-| マネジメント・ストラテジ計算 | Chapter 10, p.331-357 |
-| 科目B maintenance | Chapter 11, p.363-398 |
-| 令和6年度公開問題 | Chapter 12, p.401-429 |
+| 2進数 | Ch.2.1 p.034-037, Ch.2.2 p.038-042, Ch.2.3 p.043-050, Ch.2.4 p.051-056, Ch.2.5 p.057-060 |
+| 論理演算 | Ch.3.1 p.069-071, Ch.3.2 p.072-075, Ch.3.3 p.076-080, Ch.3.4 p.081-088, Ch.3.5 p.089-096 |
+| データベース | Ch.4.1 p.108-111, Ch.4.2 p.112-118, Ch.4.3 p.119-133 split into three parts, Ch.4.4 p.134-140, Ch.4.5 p.141-146 |
+| ネットワーク | Ch.5.1 p.155-160, Ch.5.2 p.161-167, Ch.5.3 p.168-172, Ch.5.4 p.173-183, Ch.5.5 p.184-188 |
+| セキュリティ | Ch.6.1 p.196-200, Ch.6.2 p.201-209, Ch.6.3 p.210-217, Ch.6.4 p.218-220, Ch.6.5 p.221-225 |
+| アルゴリズム・データ構造 | Ch.7.1 p.237-243, Ch.7.2 p.244-252, Ch.7.3 p.253-262, Ch.7.4 p.263-268 |
+| テクノロジ系計算 | Ch.8.1 p.279-284, Ch.8.2 p.285-288, Ch.8.3 p.289-296, Ch.8.4 p.297-301 |
+| マネジメント・ストラテジ | Ch.9.1 p.311-315, Ch.9.2 p.316-323, Ch.9.3 p.324-328 |
+| マネジメント・ストラテジ計算 | Ch.10.1 p.337-346, Ch.10.2 p.347-352, Ch.10.3 p.353-357 |
+| 科目B maintenance | Ch.11.1 p.368-386, Ch.11.2 p.387-391, Ch.11.3 p.392-398 |
+| 令和6年度公開問題 | Ch.12.1 p.404-410, Ch.12.2-12.3 p.411-417, Ch.12.4-12.6 p.418-429 |
 
 ## June Daily Plan
 
-| Date | Main Theme | Book Pages | Practice Focus |
+| Date | Main Theme | 20-Minute Reading Assignment | Practice Focus |
 |---|---|---|---|
-| 2026-06-01 | データベース / マネジメント・ストラテジ計算 | Ch.4 p.108-118, p.134-140; Ch.9 p.311-315; Ch.10 p.347-352; Ch.7 p.244-252 | DB 4, management/strategy calculation 4, security/network maintenance 2 |
-| 2026-06-02 | 情報セキュリティ / 法務 | Ch.6 p.196-220; Ch.9 p.316-323; Ch.8 p.279-288; Ch.11 p.387-391 | Security 5, law 3, calculation 2 |
-| 2026-06-03 | ネットワーク / 情報セキュリティ対策 | Ch.5 p.155-183; Ch.8 p.285-288; Ch.6 p.201-220; Ch.11 p.387-391 | Network 4, security countermeasures 4, calculation 2 |
-| 2026-06-04 | データベース正規化 / SQL | Ch.4 p.112-133; Ch.4 p.141-146 | SQL 3, normalization 3, transaction 2, security 2 |
-| 2026-06-05 | セキュリティ攻撃手法 / 認証 | Ch.6 p.196-209; Ch.11 p.387-391 | Attack methods 4, authentication 3, digital signature/MAC 2, calculation 1 |
-| 2026-06-06 | ネットワーク計算 / IPアドレス | Ch.5 p.168-183; Ch.8 p.285-288 | IP/subnet 3, transmission time 3, DNS/DHCP/SNMP 2, security 2 |
-| 2026-06-07 | 週次復習1: DB・NW・Security | Ch.4 p.108-146; Ch.5 p.155-188; Ch.6 p.196-220 | Mixed review from missed/high-risk areas, 10 科目A questions |
-| 2026-06-08 | 2進数 / 基数変換 | Ch.2 p.034-060; Ch.8 p.279-288 | Base conversion 4, two's complement 3, bit shift 2, security 1 |
-| 2026-06-09 | 論理演算 / ビット操作 | Ch.3 p.069-094; Ch.2 p.051-060 | AND/OR/XOR 4, mask 3, truth table 2, DB 1 |
-| 2026-06-10 | 稼働率 / システム性能計算 | Ch.8 p.279-285; Ch.10 p.337-346 | Availability 4, MTBF/MTTR 2, MIPS/performance 2, network 2 |
-| 2026-06-11 | 法務集中: 著作権・個人情報・不正アクセス | Ch.9 p.316-323 | Law 6, security 2, management 2 |
-| 2026-06-12 | マネジメント系: プロジェクト・サービス | Ch.9 p.311-315; Ch.10 p.337-346 | Project 3, service management 3, audit 2, calculation 2 |
-| 2026-06-13 | ストラテジ系: 経営・会計・投資 | Ch.9 p.316-323; Ch.10 p.347-352 | ROI 2, break-even 2, business strategy 3, law 1, security 2 |
-| 2026-06-14 | 週次復習2: 計算問題 | Ch.2 p.034-060; Ch.3 p.069-094; Ch.8 p.279-301; Ch.10 p.337-357 | Calculation-only review: base conversion, transmission, availability, break-even |
-| 2026-06-15 | データベース応用 / トランザクション | Ch.4 p.119-146 | SQL 3, transaction 3, lock/recovery 2, security 2 |
-| 2026-06-16 | ネットワーク応用 / DMZ・Firewall・WAF | Ch.5 p.155-188; Ch.6 p.210-220 | Network security 4, DMZ/WAF/firewall 3, protocol 2, calculation 1 |
-| 2026-06-17 | セキュリティ管理 / 監査 | Ch.6 p.218-225; Ch.9 p.311-315 | Security management 4, system audit 3, backup/BCP 2, law 1 |
-| 2026-06-18 | アルゴリズム基礎 maintenance | Ch.7 p.237-252; Ch.11 p.368-386 | Search/sort 3, pseudo-language reading 2, 科目A logic/data structure 3, security 2 |
-| 2026-06-19 | データ構造 / 木・リスト・スタック | Ch.7 p.253-268 | Data structure 4, tree/search 2, logic operation 2, DB 2 |
-| 2026-06-20 | テクノロジ系総合 | Ch.8 p.271-301 | Availability 2, performance 2, network calculation 2, DB 2, security 2 |
-| 2026-06-21 | 週次復習3: DB・Security・Law | Ch.4 p.108-146; Ch.6 p.196-225; Ch.9 p.316-323 | Mixed review, focus on wrong terms and law/security boundaries |
-| 2026-06-22 | 令和6年度公開問題: 科目A前半 | Ch.12 p.404-412 | Public questions A, first half; classify every missed question |
-| 2026-06-23 | 令和6年度公開問題: 科目A後半 | Ch.12 p.404-412 | Public questions A, second half; extract weak categories |
-| 2026-06-24 | 公開問題復習 / 弱点補強1 | Ch.12 p.412-417; relevant weak chapter pages | Rework missed public questions, 10 DB-backed questions |
-| 2026-06-25 | 公開問題復習 / 弱点補強2 | Ch.12 p.412-417; relevant weak chapter pages | Rework security/network/law mistakes |
-| 2026-06-26 | 模擬セットA: Security + Network | Ch.5 p.155-188; Ch.6 p.196-225 | Timed 10-question set, target 8/10 |
-| 2026-06-27 | 模擬セットB: DB + Calculation | Ch.4 p.108-146; Ch.8 p.279-301; Ch.10 p.337-357 | Timed 10-question set, write formulas before solving |
-| 2026-06-28 | 模擬セットC: Management + Strategy + Law | Ch.9 p.311-328; Ch.10 p.337-357 | Timed 10-question set, identify legal/management keywords |
-| 2026-06-29 | Final weak-point rotation | Review only pages linked to mistake log | 10 questions from top 3 weak categories |
-| 2026-06-30 | Monthly review and next-month planning | All marked pages; progress and mistake log | Summarize June accuracy, update weak_points and July plan |
+| 2026-06-01 | データベース / マネジメント・ストラテジ計算 | Ch.4.1 E-R図 p.108-111; Ch.10.2 ストラテジ計算 p.347-352 | DB 4, management/strategy calculation 4, security/network maintenance 2 |
+| 2026-06-02 | 情報セキュリティ / 法務 | Ch.6.1 攻撃手法 p.196-200; Ch.9.2 法務部分 p.316-323 | Security 5, law 3, calculation 2 |
+| 2026-06-03 | ネットワーク / 情報セキュリティ対策 | Ch.5.4 IPアドレス p.173-183; Ch.6.3 セキュリティ対策 p.210-217 | Network 4, security countermeasures 4, calculation 2 |
+| 2026-06-04 | SQL基礎 / 正規化 | Ch.4.2 正規化 p.112-118; Ch.4.3 SQL SELECT基礎 p.119-123 | SQL 3, normalization 3, transaction 2, security 2 |
+| 2026-06-05 | 認証 / 暗号 / 署名 | Ch.6.2 セキュリティ技術 p.201-209 | Attack methods 3, authentication 3, MAC/signature/encryption 3, calculation 1 |
+| 2026-06-06 | DNS・DHCP・SNMP / ネットワーク構成 | Ch.5.1 ネットワーク構成とプロトコル p.155-160; Ch.5.2 OSI基本参照モデル p.161-167 | DNS/DHCP/SNMP 3, OSI 2, transmission calculation 3, security 2 |
+| 2026-06-07 | Weekly Review 1 | No new pages. Review marked parts from 06-01 to 06-06 | Mixed review from missed/high-risk areas, 10 科目A questions |
+| 2026-06-08 | 2進数: 基数変換 | Ch.2.1 10進数と2進数 p.034-037; Ch.2.2 2進数と16進数 p.038-042 | Base conversion 5, hexadecimal 2, two's complement 2, security 1 |
+| 2026-06-09 | 2進数: 補数・シフト | Ch.2.3 2の補数と小数点形式 p.043-050; Ch.2.4 シフト演算 p.051-056 | Two's complement 4, shift 3, bit operation 2, DB 1 |
+| 2026-06-10 | 論理演算: 真理値表 | Ch.3.1 論理演算とベン図 p.069-071; Ch.3.2 条件結合 p.072-075 | AND/OR/NOT 3, truth table 3, condition logic 2, network 2 |
+| 2026-06-11 | 論理演算: マスク・加算 | Ch.3.3 マスク p.076-080; Ch.3.4 論理演算による加算 p.081-088 | Mask 3, XOR 3, adder/carry 2, security 2 |
+| 2026-06-12 | データベース: SQL条件 | Ch.4.3 SQL WHERE/AND/OR p.124-128 | SQL 5, condition reading 2, injection prevention 2, calculation 1 |
+| 2026-06-13 | データベース: 集計・結合 | Ch.4.3 SQL集計/結合 p.129-133; Ch.4.5 練習 p.141-143 | SQL join/group 4, DB design 2, transaction 2, law 2 |
+| 2026-06-14 | Weekly Review 2: Calculation | No new pages. Review Ch.2 p.034-056 and Ch.3 p.069-088 marked parts | Calculation-only review: base conversion, bit operation, transmission, availability |
+| 2026-06-15 | トランザクション / ロック | Ch.4.4 トランザクション処理 p.134-140 | Transaction 4, lock/recovery 3, SQL 2, security 1 |
+| 2026-06-16 | ネットワーク識別 / IP | Ch.5.3 ネットワーク識別番号 p.168-172; Ch.5.4 IPアドレス p.173-177 | IP/subnet 4, routing/basic protocol 2, calculation 2, security 2 |
+| 2026-06-17 | ネットワーク計算 | Ch.5.4 IPアドレス p.178-183; Ch.8.2 技術要素計算 p.285-288 | Transmission time 4, line utilization 3, IP 2, security 1 |
+| 2026-06-18 | セキュリティ対策 / 管理 | Ch.6.3 セキュリティ対策 p.210-217; Ch.6.4 セキュリティ管理 p.218-220 | WAF/IDS/DMZ 3, security management 3, audit/backup 2, law 2 |
+| 2026-06-19 | 法務 / ストラテジ要点 | Ch.9.2 ストラテジ系要点 p.316-323 | Law 4, business strategy 3, security 2, calculation 1 |
+| 2026-06-20 | マネジメント要点 | Ch.9.1 マネジメント系要点 p.311-315 | Project 3, service management 3, audit 2, security 2 |
+| 2026-06-21 | Weekly Review 3 | No new pages. Review 06-15 to 06-20 marked parts | Mixed review: DB, network, security, management/law |
+| 2026-06-22 | 稼働率 / 性能計算 | Ch.8.1 コンピュータシステム計算 p.279-284 | Availability 4, MTBF/MTTR 2, MIPS/performance 2, network 2 |
+| 2026-06-23 | 損益分岐点 / ROI | Ch.10.2 ストラテジ系計算 p.347-352 | Break-even 3, ROI 3, sales/profit 2, law 2 |
+| 2026-06-24 | マネジメント計算 | Ch.10.1 マネジメント系計算 p.337-346 | PERT 3, man-month/cost 3, SLA 2, DB 2 |
+| 2026-06-25 | アルゴリズム maintenance | Ch.7.1 ソート p.237-243; Ch.11.1 pseudo-language p.368-372 | Sort/search 3, pseudo-language reading 2, 科目A logic/data structure 3, security 2 |
+| 2026-06-26 | データ構造 maintenance | Ch.7.2 サーチ p.244-252; Ch.7.3 データ構造 p.253-257 | Tree/list/stack 3, search 2, bit/logic 2, DB 2, security 1 |
+| 2026-06-27 | 令和6年度公開問題 A: first half | Ch.12.1 科目A公開問題 p.404-407 | Public questions A first half; classify every missed item |
+| 2026-06-28 | 令和6年度公開問題 A: second half | Ch.12.1 科目A公開問題 p.408-410; Ch.12.2 answer p.411 | Public questions A second half; write reason for every mistake |
+| 2026-06-29 | 公開問題解説 / 弱点補強 | Ch.12.3 科目A解説 p.412-417 | Rework public-question misses, 10 DB-backed questions from weak categories |
+| 2026-06-30 | Monthly Review / July Planning | No new pages. Review progress, mistake_log, and marked book pages | Summarize June accuracy, update weak_points, plan July rotation |
 
-## Rotation Rules for Daily Question Selection
+## Rules for Daily Generation
 
-- Generate 10 科目A questions per day.
-- At least 2 questions should be from 情報セキュリティ unless the day is a pure weekly calculation review.
+- Use the day's `20-Minute Reading Assignment`, not the broad chapter range.
+- Generate 10 科目A questions.
+- At least 2 questions should be from 情報セキュリティ unless it is a pure weekly calculation review.
 - At least 2 questions should be from ネットワーク or データベース.
 - At least 2 questions should be from マネジメント系 / ストラテジ系 / 法務.
 - At least 1 question should be a calculation problem.
