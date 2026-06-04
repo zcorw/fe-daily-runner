@@ -1,9 +1,10 @@
 {
-  "last_run_date": "2026-06-04",
-  "last_daily_page": "docs/daily/2026/06/2026-06-04.md",
+  "last_run_date": "2026-06-05",
+  "last_daily_page": "docs/daily/2026/06/2026-06-05.md",
   "last_topics": [
-    "SQL基礎",
-    "正規化"
+    "認証",
+    "暗号",
+    "署名"
   ],
   "last_question_count": 10
 }
