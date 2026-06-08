@@ -62,6 +62,10 @@ class FragmentParser(HTMLParser):
         attr = {key.lower(): value or "" for key, value in attrs}
         if tag == "br":
             self.parts.append("\n")
+        elif tag == "sup":
+            self.parts.append("^")
+        elif tag == "sub":
+            self.parts.append("_")
         elif tag in {"div", "p", "li", "tr"} and self.parts:
             self.parts.append("\n")
         elif tag == "img":
